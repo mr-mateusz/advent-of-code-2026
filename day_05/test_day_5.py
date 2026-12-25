@@ -1,6 +1,6 @@
 import pytest
 
-from solution import apply_operation, append, multiply, divide, replace, octal, bksp, press_buttons
+from .solution import apply_operation, append, multiply, divide, replace, octal, bksp, press_buttons
 
 
 def test_append() -> None:
